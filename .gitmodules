@@ -1,0 +1,15 @@
+[submodule "hugegraph"]
+	path = hugegraph
+	url = https://github.com/apache/hugegraph
+[submodule "hugegraph-toolchain"]
+	path = hugegraph-toolchain
+	url = https://github.com/apache/hugegraph-toolchain
+[submodule "hugegraph-computer"]
+	path = hugegraph-computer
+	url = https://github.com/apache/hugegraph-computer
+[submodule "hugegraph-ai"]
+	path = hugegraph-ai
+	url = https://github.com/apache/hugegraph-ai
+[submodule "hugegraph-doc"]
+	path = hugegraph-doc
+	url = https://github.com/apache/hugegraph-doc
